@@ -1,0 +1,6 @@
+{
+  "name": "Esports Lounge & Gaming Cafe Template",
+  "description": "White-label single-page template for modern gaming cafes and esports lounges featuring live theme switching, squad floor map selection, WhatsApp booking inquiries, and an interactive owner demo mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
